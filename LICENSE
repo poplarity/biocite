@@ -1,0 +1,54 @@
+MIT License (Code & Open Protocol Checklists)
+
+Copyright (c) 2026 Yian Wang / BioCite Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+===============================================================================
+OPEN DATA ATTRIBUTION & RESEARCH USE ONLY (RUO) NOTICE
+===============================================================================
+
+The MIT License above applies to the source code, CLI tools, tests, issue
+templates, and open wet-lab reagent checklists (`protocols/`) published in this
+repository.
+
+Upstream scientific datasets referenced by BioCite (https://biocite.org) remain
+governed by their respective open licenses and terms:
+
+1. Commercial-Compatible Open Data & Media:
+   - Europe PMC / NCBI PMC Methods Excerpts & Open Validation Figures:
+     Filtered to CC BY (2.0 / 3.0 / 4.0) or CC0 1.0 (CC BY-NC / NC-ND excluded).
+   - Human Protein Atlas (HPA): CC BY-SA 3.0 (proteinatlas.org).
+   - ChEMBL Open Bioactive Pharmacology Metadata: CC BY-SA 3.0 (EMBL-EBI).
+   - Expasy Cellosaurus & ICLAC Cell Line Registry: CC BY 4.0.
+   - YCharOS Open CRISPR-KO Antibody Characterization: CC BY 4.0.
+   - ENCODE Portal Antibody Characterization Metadata: ENCODE Open Data Policy.
+   - UniProt & PubChem: CC BY 4.0 / Public Domain.
+
+2. Non-Commercial Directory Metadata Boundary:
+   - SciCrunch Antibody Registry (RRID directory metadata on biocite.org):
+     Used strictly for non-commercial academic and research indexing.
+     Commercial redistribution requires a separate SciCrunch commercial license
+     or direct vendor-authorized catalog feeds. The 10 checklists published in
+     `protocols/` in this repository exclude SciCrunch-only directory records.
+
+3. Research Use Only (RUO):
+   - All reagent records, checklists, and market reference price ranges are
+     strictly for Research Use Only (RUO) and must not be used for clinical
+     diagnosis, therapeutic administration, or in vitro diagnostics (IVD).

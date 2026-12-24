@@ -1,0 +1,65 @@
+name: 申请收录缺失试剂或品牌 / Request Missing Reagent
+description: 在 BioCite 中未查到常用抗体、化合物、试剂盒、耗材或品牌目录时提交补录请求。
+title: "[Missing Reagent] "
+labels: ["missing-reagent"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈缺失条目。请尽量填写准确的品牌与货号，方便核对并纳入后续索引更新。
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 试剂品类 / Category
+      options:
+        - 科研抗体 (Antibodies)
+        - 小分子与工具化合物 (Biochemicals)
+        - 重组蛋白 (Proteins)
+        - 实验试剂盒 (Kits)
+        - 细胞系与培养工具 (Cell Lines & Culture Tools)
+        - 常规耗材与缓冲液 (Consumables & Buffers)
+        - 模式生物与动物模型 (Model Organisms)
+        - 实验室仪器 (Instruments)
+    validations:
+      required: true
+
+  - type: input
+    id: brand
+    attributes:
+      label: 品牌名称 / Brand
+      placeholder: "例如：Proteintech / Abcam / Beyotime / MedChemExpress"
+    validations:
+      required: true
+
+  - type: input
+    id: catalog
+    attributes:
+      label: 货号 / Catalog Number
+      placeholder: "例如：66444-1-Ig（若申请收录整个品牌可填写：品牌目录）"
+    validations:
+      required: true
+
+  - type: input
+    id: product_name
+    attributes:
+      label: 产品名称、靶点或修饰位点 / Product Name or Target
+      placeholder: "例如：Phospho-AKT (Ser473) 抗体 / Erastin / CAS 571203-78-6"
+    validations:
+      required: true
+
+  - type: input
+    id: reference_url
+    attributes:
+      label: 官网页面链接或文献 PMID / Official URL or Paper PMID
+      placeholder: "https://... 或 PMID: 12345678"
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充说明 / Additional Context
+      placeholder: "常用实验场景（如 WB / IF / IHC / 流式）、常用稀释比或 RRID（如有）。"
+    validations:
+      required: false

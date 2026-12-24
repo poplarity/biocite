@@ -1,0 +1,48 @@
+name: 数据勘误与纠错 / Report Data Correction
+description: 反馈货号、已停产状态、物种/宿主/克隆性标注、外链失效或配液安全注意事项误差。
+title: "[Data Correction] "
+labels: ["data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        发现站点或本仓库试剂清单中的信息有误时，请提供对应页面链接与可核验依据（官网说明书或文献 PMID）。
+
+  - type: input
+    id: target_url
+    attributes:
+      label: BioCite 试剂链接或清单路径 / BioCite URL or File Path
+      placeholder: "例如：https://biocite.org/reagent/cst-9271 或 protocols/phospho-wb.md"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: 错误类型 / Issue Type
+      options:
+        - 货号、名称或规格错误
+        - 产品已停产或下架
+        - 反应物种、宿主、克隆性或应用标注有误
+        - PTM 修饰位点或分子量信息有误
+        - 配液溶剂、稳定性或操作注意事项勘误
+        - 品牌官网链接失效
+        - 其他数据问题
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 当前显示与建议修正内容 / Current vs Expected
+      placeholder: "请简述当前看到的错误内容，以及应修正为什么。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 核验依据 / Source of Truth
+      placeholder: "品牌官网产品页链接、最新说明书版本号，或相关开放获取文献 PMID / DOI。"
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: BioCite 在线试剂检索 (Online Search)
+    url: https://biocite.org
+    about: 检索 1,307,302 款科研试剂、PTM 修饰位点与开放获取文献引用记录。
+  - name: 方案查试剂与在线实验模板 (Protocol Lookup)
+    url: https://biocite.org/protocol
+    about: 粘贴实验步骤或论文 PMID，在线整理试剂清单、核对化学禁忌并导出采购表或 KRT。

@@ -1,0 +1,60 @@
+name: 投稿常用实验试剂清单 / Submit a Wet-Lab Protocol Checklist
+description: 推荐新的高频湿实验模板，审核核对后会整理收录至 protocols/ 目录与 biocite.org/protocol。
+title: "[Protocol Checklist] "
+labels: ["protocol-template"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎分享您课题组稳定跑通的常用实验试剂清单。请仅提供公开科研方案，切勿包含未发表课题保密数据或临床诊断流程。
+
+  - type: input
+    id: title
+    attributes:
+      label: 实验名称 / Experiment Title
+      placeholder: "例如：小鼠组织 ChIP-seq 染色质免疫沉淀试剂清单"
+    validations:
+      required: true
+
+  - type: input
+    id: category_time
+    attributes:
+      label: 所属分类与常规周期 / Category and Typical Duration
+      placeholder: "例如：表观遗传 / 2-3 天"
+    validations:
+      required: true
+
+  - type: textarea
+    id: reagents
+    attributes:
+      label: 核心试剂与耗材列表 / Core Reagents and Consumables
+      description: 建议按「角色 | 名称 | 品牌 | 货号 | 常用稀释比或工作浓度」列出（可补充验证过的国产替代款）。
+      placeholder: |
+        - 一抗 | H3K27ac 兔单抗 | CST | #8173 | ChIP 1:100
+        - 磁珠 | Dynabeads Protein G | Thermo Fisher | 10004D | 30 μL / IP
+    validations:
+      required: true
+
+  - type: textarea
+    id: pitfalls
+    attributes:
+      label: 关键安全与操作注意事项 / Key Pitfalls and Safety Notes
+      placeholder: "例如：交联时间控制、溶剂兼容性、必须设置的阴性对照等。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 简要步骤骨架 / Step Outline
+      placeholder: "按 3-5 个阶段简述操作流程即可。"
+    validations:
+      required: false
+
+  - type: input
+    id: reference
+    attributes:
+      label: 参考公开文献 PMID 或 DOI（可选） / Reference PMID or DOI
+      placeholder: "PMID: ... 或 https://doi.org/..."
+    validations:
+      required: false
